@@ -60,7 +60,7 @@ permalink: /news/
 - **Happy holidays to everyone from the HVC Lab!**
 - Lab Christmas Brunch: It has become a tradition already, including the special waffle recipe!
 - [Prof. Dr. Tamara Rathcke](https://tamara-rathcke.github.io) visits us and presents her work at the cognitive science colloquium.
-- **Luzie** mentors three M.A. Neurobiology students as part of their a three-week general research internship.
+- **Luzie** mentors three M.A. Neurobiology students as part of their three-week general research internship.
 - **Diana** submitted her thesis (M.Sc. Neurobiology), congrats! She is staying with us until the end of the semester to continue her project.
 
 ### November
