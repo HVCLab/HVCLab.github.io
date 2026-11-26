@@ -22,7 +22,7 @@
   photo: /images/team/yulia_oganian.jpg
 
 
-- name: Peter Bang
+- name: Dr. Peter Bang
   is_pi: False
   is_current: True
   position: Postdoctoral Researcher
@@ -43,7 +43,7 @@
   photo: /images/team/peter_bang.jpg
 
 
-- name: Lena Henke
+- name: Dr. Lena Henke
   is_pi: False
   is_current: True
   position: Postdoctoral Researcher

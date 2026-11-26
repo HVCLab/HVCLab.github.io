@@ -8,6 +8,11 @@ permalink: /news/
 
 <hr>
 
+### November
+- Congratulations to **Victoria**, who has successfully completed her Master's Thesis!
+- **Peter** hosts Dr. Lau Møller Andersen for his [CIN exchanges](https://uni-tuebingen.de/forschung/forschungsschwerpunkte/cin/news-veranstaltungsreihen/cin-veranstaltungsreihen/cin-exchanges/#c2588331) talk "Taking the cerebellum seriously in MEG: (it ain't primitive; it ain't unmeasurable)".
+- **Luzie** mentors three M.A. Neurobiology students as part of their a three-week general research internship.
+
 ### October
 - **Patricia** has successfully completed her Master's Thesis. Congratulations! It's great that she is staying with us to continue her project.
 
